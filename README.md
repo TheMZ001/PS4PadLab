@@ -20,7 +20,9 @@ PS4 PadLab helps you test your PS4 controller, check button functionality, inspe
 
 📥 Download
 
-Get the latest version from the "GitHub Releases" (../../releases) page.
+Get the latest version of PS4 PadLab:
+
+"⬇️ Download PS4 PadLab v1.0" (https://github.com/TheMZ001/PS4PadLab/releases/tag/v1.0)
 
 💻 Compatibility
 
