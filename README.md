@@ -1,6 +1,6 @@
 🎮 PS4 PadLab
 
-A PS4 Controller Diagnostic & Testing Tool
+A Cross-Platform PS4 Controller Diagnostic & Testing Tool
 
 PS4 PadLab helps you test your PS4 controller, check button functionality, inspect analog sticks, and identify potential response issues.
 
@@ -20,13 +20,14 @@ PS4 PadLab helps you test your PS4 controller, check button functionality, inspe
 
 📥 Download
 
-Download the latest version from the "Releases" (../../releases) page.
+Get the latest version from the "GitHub Releases" (../../releases) page.
 
 💻 Compatibility
 
-- Designed for PS4 controller testing.
-- Requires a compatible device and connection method.
-- Controller functionality may vary depending on the device and browser.
+- 🌐 Supports all major operating systems.
+- 💻 Works across different platforms.
+- 🎮 Designed for PS4 controller testing.
+- 🔌 Requires a compatible controller connection.
 
 ⚠️ Disclaimer
 
@@ -40,4 +41,4 @@ Coded & Developed by "The_MZ" (https://github.com/The-MZ)
 
 PS4 PadLab — Test your controller. Know its condition.
 
-© 2026 The_MZ. All rights reserved.
+© 2026 "The_MZ" (https://github.com/The-MZ). All rights reserved.
